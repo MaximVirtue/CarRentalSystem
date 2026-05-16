@@ -1,0 +1,17 @@
+C:\Users\RSS\Desktop\University\ASP.NET Car dealership\CarRentalSystem\src\BookingService.Application\bin\Debug\net10.0\BookingService.Application.deps.json
+C:\Users\RSS\Desktop\University\ASP.NET Car dealership\CarRentalSystem\src\BookingService.Application\bin\Debug\net10.0\BookingService.Application.dll
+C:\Users\RSS\Desktop\University\ASP.NET Car dealership\CarRentalSystem\src\BookingService.Application\bin\Debug\net10.0\BookingService.Application.pdb
+C:\Users\RSS\Desktop\University\ASP.NET Car dealership\CarRentalSystem\src\BookingService.Application\bin\Debug\net10.0\BookingService.Domain.dll
+C:\Users\RSS\Desktop\University\ASP.NET Car dealership\CarRentalSystem\src\BookingService.Application\bin\Debug\net10.0\Shared.Contracts.dll
+C:\Users\RSS\Desktop\University\ASP.NET Car dealership\CarRentalSystem\src\BookingService.Application\bin\Debug\net10.0\BookingService.Domain.pdb
+C:\Users\RSS\Desktop\University\ASP.NET Car dealership\CarRentalSystem\src\BookingService.Application\bin\Debug\net10.0\Shared.Contracts.pdb
+C:\Users\RSS\Desktop\University\ASP.NET Car dealership\CarRentalSystem\src\BookingService.Application\obj\Debug\net10.0\BookingService.Application.csproj.AssemblyReference.cache
+C:\Users\RSS\Desktop\University\ASP.NET Car dealership\CarRentalSystem\src\BookingService.Application\obj\Debug\net10.0\BookingService.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RSS\Desktop\University\ASP.NET Car dealership\CarRentalSystem\src\BookingService.Application\obj\Debug\net10.0\BookingService.Application.AssemblyInfoInputs.cache
+C:\Users\RSS\Desktop\University\ASP.NET Car dealership\CarRentalSystem\src\BookingService.Application\obj\Debug\net10.0\BookingService.Application.AssemblyInfo.cs
+C:\Users\RSS\Desktop\University\ASP.NET Car dealership\CarRentalSystem\src\BookingService.Application\obj\Debug\net10.0\BookingService.Application.csproj.CoreCompileInputs.cache
+C:\Users\RSS\Desktop\University\ASP.NET Car dealership\CarRentalSystem\src\BookingService.Application\obj\Debug\net10.0\BookingS.9C323D69.Up2Date
+C:\Users\RSS\Desktop\University\ASP.NET Car dealership\CarRentalSystem\src\BookingService.Application\obj\Debug\net10.0\BookingService.Application.dll
+C:\Users\RSS\Desktop\University\ASP.NET Car dealership\CarRentalSystem\src\BookingService.Application\obj\Debug\net10.0\refint\BookingService.Application.dll
+C:\Users\RSS\Desktop\University\ASP.NET Car dealership\CarRentalSystem\src\BookingService.Application\obj\Debug\net10.0\BookingService.Application.pdb
+C:\Users\RSS\Desktop\University\ASP.NET Car dealership\CarRentalSystem\src\BookingService.Application\obj\Debug\net10.0\ref\BookingService.Application.dll
